@@ -7,15 +7,15 @@ description: Build a full ServiceNow app with a Lux (AIUX) UI using Build Agent 
 
 Lux is the product name for the AIUX framework (`@servicenow/aiux`, Lit, `AIUXElement`). Output for Lux requests is a Lux app, never a React UI Page.
 
-Studio cannot install `@servicenow/aiux`, so it cannot compile or install a Lux app. Build Agent writes all the source. A person (or a script) compiles and installs the Lux app on a laptop with Lux Lab or `now-sdk`. Plan for that split from the start.
+Build Agent writes all the source and then builds and installs it. Studio does not always have `@servicenow/aiux` available; if the build cannot resolve it, hand the finished source over with the short handoff below.
 
 Invoke these companion skills before writing Lux code: `lux-aiux-build` (main Lux rules), `lux-ref-app` (scaffold, pages, navigation, theme), `lux-ref-foundation` (AIUXElement, Lit, SSR, data fetching), `lux-ref-design` (DaisyUI, Tailwind, validation).
 
-## Output rules (read first)
+## Build rules (read first)
 
-- Never run build or install on the Lux UI app, and never try to fix a missing `@servicenow/aiux`. Studio cannot install it, by design.
-- Do not explain what tools you lack or why a build would fail.
-- Your last message is the handoff and nothing else, at most 10 lines: both scopes, the files written in one line, the REST URL the UI calls, then exactly these commands and the route.
+1. Write the Lux UI app source, then run `build`, fix any errors in the source, then run `build_install`.
+2. If the build fails only with `Could not resolve aiux-sdk/build`, `@servicenow/aiux` is missing here. Stop after one retry. Do not try other fixes and do not explain.
+3. Your last message is short, at most 10 lines: scopes, the files in one line, the REST URL if any, the route `/aiux/<basename>/<page>`. Only if the build could not run, add exactly these commands:
 
 ```
 cd <ui app folder>
@@ -24,14 +24,12 @@ pnpm build
 pnpm run deploy
 ```
 
-Route: `/aiux/<basename>/<page>`.
-
 ## 1. Two apps, never one
 
 1. Fluent app (backend): tables, roles, ACLs, Scripted REST APIs, Script Includes, properties. Build it and install it from Studio as usual. Write no Lux or UI files in this app.
-2. Lux UI app: `aiux.json`, `application.js`, `theme.js`, `pages/<route>/page.js`, components, `lib/`. Write source only. Do not run build or install on this app.
+2. Lux UI app: `aiux.json`, `application.js`, `theme.js`, `pages/<route>/page.js`, components, `lib/`. Write the source, then build and install it (see the build rules).
 
-Why two: the Fluent app stays in Studio and is never touched from the laptop. Only the UI app (no Fluent objects) is installed locally, so the backend and Studio cannot drift apart.
+Why two: if the UI app has to be built on a laptop, the Fluent app stays in Studio and is never touched from the laptop, so the backend and Studio cannot drift apart.
 
 ## 2. Scopes
 
@@ -116,6 +114,6 @@ Add any chart or utility libraries the code imports (for example `d3-scale`, `d3
 
 ## 6. Handoff
 
-Follow the output rules above. Include any data the backend still needs seeded. Use `pnpm run deploy`; plain `pnpm deploy` is a different pnpm command.
+Follow the build rules above. Include any data the backend still needs seeded. Use `pnpm run deploy`; plain `pnpm deploy` is a different pnpm command.
 
-After the install, the UI app must not be edited in Studio. Change the source locally (or ask Build Agent), export, rebuild and redeploy.
+If the UI app was installed from a laptop, do not edit it in Studio afterwards. Change the source locally (or ask Build Agent), export, rebuild and redeploy.

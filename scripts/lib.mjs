@@ -13,8 +13,8 @@ export const launch = () => chromium.launch({headless: true, executablePath: EXE
 // Opens a classic page with the saved login so window.g_ck (the session token) exists, then
 // returns small helpers for the Table API and any other instance REST path.
 // With INSTANCE_USER and INSTANCE_PASSWORD set, calls use Basic auth and no browser session is
-// needed (use this when the login has multi-factor authentication). Otherwise the saved browser
-// session from scripts/login.mjs is used.
+// needed (use this when the login has multi-factor authentication). If Basic auth is refused, or the
+// variables are not set, the saved browser session from scripts/login.mjs is used.
 async function basicAuthed() {
   const auth = 'Basic ' + Buffer.from(`${process.env.INSTANCE_USER}:${process.env.INSTANCE_PASSWORD}`).toString('base64');
   const api = await request.newContext({extraHTTPHeaders: {Authorization: auth, Accept: 'application/json', 'Content-Type': 'application/json'}});
@@ -33,7 +33,13 @@ async function basicAuthed() {
 }
 
 export async function authed() {
-  if (process.env.INSTANCE_USER && process.env.INSTANCE_PASSWORD) return basicAuthed();
+  if (process.env.INSTANCE_USER && process.env.INSTANCE_PASSWORD) {
+    const b = await basicAuthed();
+    try { await b.get('sys_user?sysparm_limit=1&sysparm_fields=sys_id'); return b; } catch (e) {
+      if (!/ 401 /.test(e.message)) throw e;
+      await b.browser.close();   // Basic auth is off here, fall back to the saved browser session
+    }
+  }
   const browser = await launch();
   const ctx = await browser.newContext({storageState: STATE});
   const page = await ctx.newPage();
