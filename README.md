@@ -49,7 +49,9 @@ export INSTANCE_USER=<admin user> INSTANCE_PASSWORD=<password>
 node scripts/load-skills.mjs run
 ```
 
-With `INSTANCE_USER` and `INSTANCE_PASSWORD` set, the scripts call the instance with Basic auth, which also works when the login has multi-factor authentication. `node scripts/login.mjs` (browser session) is only needed by the recording scripts.
+`login.mjs` makes at most one login attempt and does nothing if the saved session still works. After any refused request, every script stops for 60 minutes and sends nothing (`.local/auth-blocked`; delete it once the account is checked), so nothing retries and locks the account.
+
+The scripts use the browser session saved by `node scripts/login.mjs` (it needs `INSTANCE_USER` and `INSTANCE_PASSWORD` once). To use Basic auth instead, set `INSTANCE_AUTH=basic` as well. Only do that where Basic auth is allowed: a refused Basic request counts as a failed login and can lock the account.
 
 The skill records belong to an app with scope `x_snc_flux` (set `SKILLS_APP_SCOPE` to use another). Create that app once, in Studio or under System Applications. The loader switches your application picker to it and restores the picker afterwards.
 
