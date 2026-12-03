@@ -1,0 +1,14 @@
+{
+  "name": "flux",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Build Agent skills for building apps with a Lux (AIUX) UI, packaged as a Fluent app",
+  "scripts": {
+    "sync": "node scripts/sync-fluent-skills.mjs",
+    "build": "now-sdk build",
+    "deploy": "now-sdk install"
+  },
+  "devDependencies": {
+    "@servicenow/sdk": "4.12.2"
+  }
+}

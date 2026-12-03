@@ -53,7 +53,10 @@ node scripts/load-skills.mjs run
 
 The skill records belong to an app with scope `x_snc_flux` (set `SKILLS_APP_SCOPE` to use another). Create that app once, in Studio or under System Applications. The loader switches your application picker to it and restores the picker afterwards.
 
-Or install the skills as an update set instead: `update-sets/flux-lux-skills-1.0.0.xml` holds the Flux app (`x_snc_flux`) and the five skills. In System Update Sets > Retrieved Update Sets, use Import Update Set from XML, then Preview and Commit.
+Other ways to get the same five skills, pick one (the instance refuses two skills with the same name):
+
+* **As a Fluent app.** The repo root is a Fluent app (`now.config.json`, scope `x_snc_flux`) whose records are the skills. In Studio or the IDE, clone `https://github.com/leojacinto/flux` as an app, then build and install. Or from a terminal: `pnpm install && pnpm build && pnpm run deploy`. After editing a skill, run `npm run sync` to regenerate `src/fluent/` from `skills/`.
+* **As an update set.** `update-sets/flux-lux-skills-1.0.0.xml` holds the Flux app and the five skills. In System Update Sets > Retrieved Update Sets, use Import Update Set from XML, then Preview and Commit.
 
 Then, in Studio's Build Agent:
 
@@ -89,6 +92,7 @@ The two example apps have `now.config.example.json` instead of `now.config.json`
 ## Layout
 
 * `skills/` — the skills and `NOTICE.md`.
+* `src/fluent/`, `now.config.json`, `package.json` — the Fluent app that installs the skills. `src/fluent/` is generated from `skills/` by `npm run sync`.
 * `prompts/` — prompt templates.
 * `update-sets/` — the skills and their app as an importable update set.
 * `scripts/` — Playwright helpers: `login`, `load-skills`, `pull-skills`, `export`, and `drive`, `c.sh`, `rec` (drive a browser by commands and record a square 1080 x 1080 video).

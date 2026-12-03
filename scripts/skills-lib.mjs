@@ -1,6 +1,8 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import {ROOT} from './lib.mjs';
+import {fileURLToPath} from 'node:url';
+
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 
 export const MAX_BODY = 65000;
 export const CORE_DIR = path.join(ROOT, 'skills');
