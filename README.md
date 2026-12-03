@@ -29,7 +29,6 @@ All skills are in `skills/<name>/SKILL.md`: front matter (`name`, `description`)
 
 | Skill | Does |
 | ----- | ---- |
-| `lux-app-method` | The method: two apps, scope handling, Fluent steps, Lux file list and config templates, porting rules, handoff summary. Not tested yet. |
 | `lux-aiux-build` | Main Lux rules for Build Agent. Includes lessons from real builds: externalised imports that pass the build and blank the page, static versus dynamic imports, self-sizing SVG components, demo data seeding, how to verify a page. |
 | `lux-ref-app` | Project scaffold, pages, navigation, theme. |
 | `lux-ref-foundation` | `AIUXElement`, Lit, SSR, loaders, data fetching, server scripts, module resolution traps. |
@@ -54,10 +53,10 @@ With `INSTANCE_USER` and `INSTANCE_PASSWORD` set, the scripts call the instance 
 
 The skill records belong to an app with scope `x_snc_flux` (set `SKILLS_APP_SCOPE` to use another). Create that app once, in Studio or under System Applications. The loader switches your application picker to it and restores the picker afterwards.
 
-Other ways to get the same five skills, pick one (the instance refuses two skills with the same name):
+Other ways to get the same four skills, pick one (the instance refuses two skills with the same name):
 
 * **As a Fluent app.** The repo root is a Fluent app (`now.config.json`, scope `x_snc_flux`) whose records are the skills. In Studio or the IDE, clone `https://github.com/leojacinto/flux` as an app, then build and install. Or from a terminal: `pnpm install && pnpm build && pnpm run deploy`. After editing a skill, run `npm run sync` to regenerate `src/fluent/` from `skills/`.
-* **As an update set.** `update-sets/flux-lux-skills-1.0.0.xml` holds the Flux app and the five skills. In System Update Sets > Retrieved Update Sets, use Import Update Set from XML, then Preview and Commit. The file can lag behind `skills/`; `scripts/build-update-set.mjs` rebuilds it from an instance that has the current skills.
+* **As an update set.** `update-sets/flux-lux-skills-1.0.0.xml` holds the Flux app and the four skills. In System Update Sets > Retrieved Update Sets, use Import Update Set from XML, then Preview and Commit. The file can lag behind `skills/`; `scripts/build-update-set.mjs` rebuilds it from an instance that has the current skills.
 
 Then, in Studio's Build Agent:
 
@@ -103,7 +102,7 @@ The two example apps have `now.config.example.json` instead of `now.config.json`
 
 Tested: the Lux skills were loaded into Build Agent, and Build Agent used them to build the Meccha Octopus test case end to end. The method itself (two apps, scope fallback, source only, config fix, handoff) was given to Build Agent in the prompts and done by hand where noted above. `lux-aiux-build` and `lux-ref-foundation` were later extended from what went wrong in other builds.
 
-Not tested: `lux-app-method`. It puts the method into a skill so the prompts can be short, but it has not been loaded or run yet.
+The two-app method (Fluent app in Studio, Lux UI app written by Build Agent, local compile when Studio cannot resolve `@servicenow/aiux`) is written up in `docs/method.md`. It is not loaded as a skill.
 
 Rerunning the Build Agent steps creates new apps with new numbered scopes.
 

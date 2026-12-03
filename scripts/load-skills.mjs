@@ -4,7 +4,8 @@
 // The records belong to the app with scope SKILLS_APP_SCOPE (default x_snc_flux). Only a session
 // whose application picker is on that app can edit them, so the script switches the picker to it
 // and puts it back afterwards. The app must exist (create it with scope x_snc_flux first).
-// Usage: node scripts/load-skills.mjs [dry|run]   (dry prints sizes only)
+// --prune also deletes records of that app that are no longer in skills/.
+// Usage: node scripts/load-skills.mjs [dry|run] [--prune]   (dry prints sizes only)
 import {authed} from './lib.mjs';
 import {CORE_DIR, MAX_BODY, listSkillFiles, readSkill} from './skills-lib.mjs';
 
@@ -29,6 +30,12 @@ for (const s of skills) {
   if (ex.length) await patch(`sn_build_agent_instruction/${ex[0].sys_id}`, rec);
   else await post('sn_build_agent_instruction', rec);
   console.log('published', s.name);
+}
+if (process.argv.includes('--prune')) {
+  const keep = new Set(skills.map(s => s.name));
+  for (const r of await get(`sn_build_agent_instruction?sysparm_query=sys_scope=${app.sys_id}&sysparm_fields=sys_id,name`)) {
+    if (!keep.has(r.name)) { await raw('DELETE', `/api/now/table/sn_build_agent_instruction/${r.sys_id}`); console.log('deleted', r.name); }
+  }
 }
 } finally {
   await picker(back);

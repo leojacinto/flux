@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?><unload unload_date="2026-12-03 14:59:58">
+<?xml version="1.0" encoding="UTF-8"?><unload unload_date="2026-12-03 15:31:09">
 <sys_remote_update_set action="INSERT_OR_UPDATE">
 <application display_value="Flux">62bf2e9c33f0d3d0cdcc4f945d5c7b3a</application>
 <application_name>Flux</application_name>
@@ -7,7 +7,7 @@
 <collisions/>
 <commit_date/>
 <deleted/>
-<description>The Flux app and five Build Agent skills for building apps with a Lux (AIUX) UI: lux-app-method, lux-aiux-build, lux-ref-app, lux-ref-foundation, lux-ref-design.</description>
+<description>The Flux app and four Build Agent skills for building apps with a Lux (AIUX) UI: lux-aiux-build, lux-ref-app, lux-ref-foundation, lux-ref-design.</description>
 <inserted/>
 <name>Flux Lux skills 1.0.0</name>
 <origin_sys_id/>
@@ -15,15 +15,15 @@
 <release_date/>
 <remote_base_update_set display_value=""/>
 <remote_parent_id/>
-<remote_sys_id>f83ec1c9f88991182340423c09d19c8e</remote_sys_id>
+<remote_sys_id>b08617143b4874410694c9167b45c9b8</remote_sys_id>
 <state>loaded</state>
 <summary/>
 <sys_created_by>admin</sys_created_by>
-<sys_created_on>2026-12-03 14:59:58</sys_created_on>
-<sys_id>b36c29f2da118723546f2f24c1f97464</sys_id>
+<sys_created_on>2026-12-03 15:31:09</sys_created_on>
+<sys_id>e5c754ac35cb1b19e14f4d8f4f218a9d</sys_id>
 <sys_mod_count>0</sys_mod_count>
 <sys_updated_by>admin</sys_updated_by>
-<sys_updated_on>2026-12-03 14:59:58</sys_updated_on>
+<sys_updated_on>2026-12-03 15:31:09</sys_updated_on>
 <update_set display_value=""/>
 <update_source display_value=""/>
 <updated/>
@@ -1145,23 +1145,23 @@ App: my-app (x_snc_my_app)
 
 Overall: 7 PASS / 3 WARN / 1 FAIL
 Priority fixes: i18n (2 strings), a11y (2 labels), observability (1 file)
-```</body><description>Lux reference: DaisyUI and Tailwind patterns, validation rules, audit and best-practice checklists, debugging guide. Invoke when styling or reviewing Lux UI.</description><name>lux-ref-design</name><sys_class_name>sn_build_agent_instruction</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-11-22 23:38:22</sys_created_on><sys_id>3d1072503334d3d0cdcc4f945d5c7b7e</sys_id><sys_mod_count>3</sys_mod_count><sys_name>lux-ref-design</sys_name><sys_package display_value="Flux" source="x_snc_flux">62bf2e9c33f0d3d0cdcc4f945d5c7b3a</sys_package><sys_policy/><sys_scope display_value="Flux">62bf2e9c33f0d3d0cdcc4f945d5c7b3a</sys_scope><sys_update_name>sn_build_agent_instruction_3d1072503334d3d0cdcc4f945d5c7b7e</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-03 14:59:55</sys_updated_on><type>skill</type></sn_build_agent_instruction></record_update>]]></payload>
+```</body><description>Lux reference: DaisyUI and Tailwind patterns, validation rules, audit and best-practice checklists, debugging guide. Invoke when styling or reviewing Lux UI.</description><name>lux-ref-design</name><sys_class_name>sn_build_agent_instruction</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-11-22 23:38:22</sys_created_on><sys_id>3d1072503334d3d0cdcc4f945d5c7b7e</sys_id><sys_mod_count>5</sys_mod_count><sys_name>lux-ref-design</sys_name><sys_package display_value="Flux" source="x_snc_flux">62bf2e9c33f0d3d0cdcc4f945d5c7b3a</sys_package><sys_policy/><sys_scope display_value="Flux">62bf2e9c33f0d3d0cdcc4f945d5c7b3a</sys_scope><sys_update_name>sn_build_agent_instruction_3d1072503334d3d0cdcc4f945d5c7b7e</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-03 15:31:03</sys_updated_on><type>skill</type></sn_build_agent_instruction></record_update>]]></payload>
 <payload_hash>-326850794</payload_hash>
-<remote_update_set display_value="Flux Lux skills 1.0.0">b36c29f2da118723546f2f24c1f97464</remote_update_set>
+<remote_update_set display_value="Flux Lux skills 1.0.0">e5c754ac35cb1b19e14f4d8f4f218a9d</remote_update_set>
 <replace_on_upgrade>false</replace_on_upgrade>
 <sys_created_by>admin</sys_created_by>
 <sys_created_on>2026-12-03 14:59:55</sys_created_on>
 <sys_id>6ae2a97b3bb413942366099ea3e45afd</sys_id>
-<sys_mod_count>1</sys_mod_count>
-<sys_recorded_at>1a23c6b4fde0000001</sys_recorded_at>
+<sys_mod_count>3</sys_mod_count>
+<sys_recorded_at>1a23c87d0020000001</sys_recorded_at>
 <sys_updated_by>admin</sys_updated_by>
-<sys_updated_on>2026-12-03 14:59:55</sys_updated_on>
+<sys_updated_on>2026-12-03 15:31:03</sys_updated_on>
 <table/>
 <target_name>lux-ref-design</target_name>
 <type>Build Agent Instruction</type>
 <update_domain>global</update_domain>
-<update_guid>62e2e97b97b413944a016a1754c4ce9c</update_guid>
-<update_guid_history>62e2e97b97b413944a016a1754c4ce9c:-326850794,26e2a97b45b4139498caef852035c0fd:-808023619,6e1036509834d3d00ad9313769638319:-326850794,bd1072502e34d3d0a6bfaaca9814d881:-808023619</update_guid_history>
+<update_guid>aa0a25b3507813943d7673cb26b09830</update_guid>
+<update_guid_history>aa0a25b3507813943d7673cb26b09830:-326850794,e60a25b384781394929ce3499bab861a:-808023619,62e2e97b97b413944a016a1754c4ce9c:-326850794,26e2a97b45b4139498caef852035c0fd:-808023619,6e1036509834d3d00ad9313769638319:-326850794,bd1072502e34d3d0a6bfaaca9814d881:-808023619</update_guid_history>
 <update_set display_value=""/>
 <view/>
 </sys_update_xml>
@@ -2426,23 +2426,23 @@ export default class HomePage extends AIUXElement {
       &lt;p&gt;${this.data ? i18n.getMessage('Loaded') : i18n.getMessage('Loading')}&lt;/p&gt;
     &lt;/div&gt;&lt;/div&gt;`;
   }
-}</body><description>Lux reference: app shell, pages, navigation, theme, backend layer, extensions, plus a known-good project scaffold (aiux.json, application.js, theme.js, package.json, now.config.json, minimal page). Invoke when creating or restructuring a Lux app.</description><name>lux-ref-app</name><sys_class_name>sn_build_agent_instruction</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-11-22 23:38:21</sys_created_on><sys_id>691072503334d3d0cdcc4f945d5c7b78</sys_id><sys_mod_count>3</sys_mod_count><sys_name>lux-ref-app</sys_name><sys_package display_value="Flux" source="x_snc_flux">62bf2e9c33f0d3d0cdcc4f945d5c7b3a</sys_package><sys_policy/><sys_scope display_value="Flux">62bf2e9c33f0d3d0cdcc4f945d5c7b3a</sys_scope><sys_update_name>sn_build_agent_instruction_691072503334d3d0cdcc4f945d5c7b78</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-03 14:59:55</sys_updated_on><type>skill</type></sn_build_agent_instruction></record_update>]]></payload>
+}</body><description>Lux reference: app shell, pages, navigation, theme, backend layer, extensions, plus a known-good project scaffold (aiux.json, application.js, theme.js, package.json, now.config.json, minimal page). Invoke when creating or restructuring a Lux app.</description><name>lux-ref-app</name><sys_class_name>sn_build_agent_instruction</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-11-22 23:38:21</sys_created_on><sys_id>691072503334d3d0cdcc4f945d5c7b78</sys_id><sys_mod_count>5</sys_mod_count><sys_name>lux-ref-app</sys_name><sys_package display_value="Flux" source="x_snc_flux">62bf2e9c33f0d3d0cdcc4f945d5c7b3a</sys_package><sys_policy/><sys_scope display_value="Flux">62bf2e9c33f0d3d0cdcc4f945d5c7b3a</sys_scope><sys_update_name>sn_build_agent_instruction_691072503334d3d0cdcc4f945d5c7b78</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-03 15:31:03</sys_updated_on><type>skill</type></sn_build_agent_instruction></record_update>]]></payload>
 <payload_hash>-1396590187</payload_hash>
-<remote_update_set display_value="Flux Lux skills 1.0.0">b36c29f2da118723546f2f24c1f97464</remote_update_set>
+<remote_update_set display_value="Flux Lux skills 1.0.0">e5c754ac35cb1b19e14f4d8f4f218a9d</remote_update_set>
 <replace_on_upgrade>false</replace_on_upgrade>
 <sys_created_by>admin</sys_created_by>
 <sys_created_on>2026-12-03 14:59:55</sys_created_on>
 <sys_id>62e2e97b3bb413942366099ea3e45af0</sys_id>
-<sys_mod_count>1</sys_mod_count>
-<sys_recorded_at>1a23c6b51900000001</sys_recorded_at>
+<sys_mod_count>3</sys_mod_count>
+<sys_recorded_at>1a23c87d1c80000001</sys_recorded_at>
 <sys_updated_by>admin</sys_updated_by>
-<sys_updated_on>2026-12-03 14:59:55</sys_updated_on>
+<sys_updated_on>2026-12-03 15:31:03</sys_updated_on>
 <table/>
 <target_name>lux-ref-app</target_name>
 <type>Build Agent Instruction</type>
 <update_domain>global</update_domain>
-<update_guid>62e22d7bbcb413944b76940c3326e61e</update_guid>
-<update_guid_history>62e22d7bbcb413944b76940c3326e61e:-1396590187,2ee2e97bc9b413948e31fa94310903ef:1027359886,6e1036501a34d3d02a401a4e07190212:-1396590187,e91072502034d3d0aef2c28933cf667b:1027359886</update_guid_history>
+<update_guid>3a0a25b3ca7813945ce59d0d0caf415b</update_guid>
+<update_guid_history>3a0a25b3ca7813945ce59d0d0caf415b:-1396590187,2a0a25b367781394fbf8441d2e685339:1027359886,62e22d7bbcb413944b76940c3326e61e:-1396590187,2ee2e97bc9b413948e31fa94310903ef:1027359886,6e1036501a34d3d02a401a4e07190212:-1396590187,e91072502034d3d0aef2c28933cf667b:1027359886</update_guid_history>
 <update_set display_value=""/>
 <view/>
 </sys_update_xml>
@@ -2454,9 +2454,7 @@ export default class HomePage extends AIUXElement {
 <name>sn_build_agent_instruction_a11072503334d3d0cdcc4f945d5c7b3a</name>
 <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sn_build_agent_instruction"><sn_build_agent_instruction action="INSERT_OR_UPDATE"><active>true</active><applies_to>instance</applies_to><body># lux-aiux-build (Lux = AIUX)
 Lux is the product name for the AIUX framework (@servicenow/aiux, Lit, AIUXElement). Output for Lux requests must be a Lux app: aiux.json, application.js, theme.js, pages/&lt;route&gt;/page.js, plus Fluent (*.now.ts) for tables, ACLs and REST APIs. Never produce React UI Pages for Lux requests.
-Before writing code, invoke lux-app-method (how to split a full app between Studio and a local Lux build), then these companion skills by name: lux-ref-app (project scaffold to copy, pages, navigation, theme), lux-ref-foundation (AIUXElement, Lit, SSR, loaders, data fetching, server scripts), lux-ref-design (DaisyUI, Tailwind, validation, audit). Paths such as references/... in the text below refer to files inside those companion skills.
-
-In Studio and Build Agent, a Lux UI app is never built or installed: write the source and finish with the short handoff described in `lux-app-method`. Do not narrate tool limits.
+Before writing code, invoke these companion skills by name: lux-ref-app (project scaffold to copy, pages, navigation, theme), lux-ref-foundation (AIUXElement, Lit, SSR, loaders, data fetching, server scripts), lux-ref-design (DaisyUI, Tailwind, validation, audit). Paths such as references/... in the text below refer to files inside those companion skills.
 
 # AIUX Build
 
@@ -2964,164 +2962,23 @@ The tool surfaces the log stream. To read values back, use
 A green build and a successful install prove **neither** that the page renders
 nor that data arrives. Both externalised imports and dynamic specifiers fail
 only in the browser. Confirm with `ui_diagnostics`; if it will not complete,
-say the result is unverified rather than implying it renders.</body><description>Build Lux (AIUX) apps, pages, widgets and components with @servicenow/aiux, Lit and AIUXElement. Use when the user asks for Lux or AIUX output (aiux.json, pages/, application.js). Output is Lux, never React UI Pages. Invoke lux-ref-app, lux-ref-foundation and lux-ref-design first.</description><name>lux-aiux-build</name><sys_class_name>sn_build_agent_instruction</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-11-22 23:38:21</sys_created_on><sys_id>a11072503334d3d0cdcc4f945d5c7b3a</sys_id><sys_mod_count>4</sys_mod_count><sys_name>lux-aiux-build</sys_name><sys_package display_value="Flux" source="x_snc_flux">62bf2e9c33f0d3d0cdcc4f945d5c7b3a</sys_package><sys_policy/><sys_scope display_value="Flux">62bf2e9c33f0d3d0cdcc4f945d5c7b3a</sys_scope><sys_update_name>sn_build_agent_instruction_a11072503334d3d0cdcc4f945d5c7b3a</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-03 14:59:56</sys_updated_on><type>skill</type></sn_build_agent_instruction></record_update>]]></payload>
-<payload_hash>1223400636</payload_hash>
-<remote_update_set display_value="Flux Lux skills 1.0.0">b36c29f2da118723546f2f24c1f97464</remote_update_set>
+say the result is unverified rather than implying it renders.</body><description>Build Lux (AIUX) apps, pages, widgets and components with @servicenow/aiux, Lit and AIUXElement. Use when the user asks for Lux or AIUX output (aiux.json, pages/, application.js). Output is Lux, never React UI Pages. Invoke lux-ref-app, lux-ref-foundation and lux-ref-design first.</description><name>lux-aiux-build</name><sys_class_name>sn_build_agent_instruction</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-11-22 23:38:21</sys_created_on><sys_id>a11072503334d3d0cdcc4f945d5c7b3a</sys_id><sys_mod_count>8</sys_mod_count><sys_name>lux-aiux-build</sys_name><sys_package display_value="Flux" source="x_snc_flux">62bf2e9c33f0d3d0cdcc4f945d5c7b3a</sys_package><sys_policy/><sys_scope display_value="Flux">62bf2e9c33f0d3d0cdcc4f945d5c7b3a</sys_scope><sys_update_name>sn_build_agent_instruction_a11072503334d3d0cdcc4f945d5c7b3a</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-03 15:31:04</sys_updated_on><type>skill</type></sn_build_agent_instruction></record_update>]]></payload>
+<payload_hash>690712456</payload_hash>
+<remote_update_set display_value="Flux Lux skills 1.0.0">e5c754ac35cb1b19e14f4d8f4f218a9d</remote_update_set>
 <replace_on_upgrade>false</replace_on_upgrade>
 <sys_created_by>admin</sys_created_by>
 <sys_created_on>2026-12-03 14:58:32</sys_created_on>
 <sys_id>de92e5f73bb413942366099ea3e45a37</sys_id>
-<sys_mod_count>2</sys_mod_count>
-<sys_recorded_at>1a23c6b532d0000001</sys_recorded_at>
+<sys_mod_count>6</sys_mod_count>
+<sys_recorded_at>1a23c87d3a90000001</sys_recorded_at>
 <sys_updated_by>admin</sys_updated_by>
-<sys_updated_on>2026-12-03 14:59:56</sys_updated_on>
+<sys_updated_on>2026-12-03 15:31:04</sys_updated_on>
 <table/>
 <target_name>lux-aiux-build</target_name>
 <type>Build Agent Instruction</type>
 <update_domain>global</update_domain>
-<update_guid>fae22d7b64b41394c8342f1383b3af7a</update_guid>
-<update_guid_history>fae22d7b64b41394c8342f1383b3af7a:1223400636,fee22d7baeb41394e27bf891e2284c26:-58705483,5a92e5f734b413946632a38fba1a5c37:1223400636,2610f2506334d3d041a38c0289d34656:1505141259,251072503034d3d00f1c00c14f7a763d:278620548</update_guid_history>
-<update_set display_value=""/>
-<view/>
-</sys_update_xml>
-<sys_update_xml action="INSERT_OR_UPDATE">
-<action>INSERT_OR_UPDATE</action>
-<application display_value="Flux">62bf2e9c33f0d3d0cdcc4f945d5c7b3a</application>
-<category>customer</category>
-<comments/>
-<name>sn_build_agent_instruction_a91072503334d3d0cdcc4f945d5c7b40</name>
-<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sn_build_agent_instruction"><sn_build_agent_instruction action="INSERT_OR_UPDATE"><active>true</active><applies_to>instance</applies_to><body># lux-app-method
-
-Lux is the product name for the AIUX framework (`@servicenow/aiux`, Lit, `AIUXElement`). Output for Lux requests is a Lux app, never a React UI Page.
-
-Studio cannot install `@servicenow/aiux`, so it cannot compile or install a Lux app. Build Agent writes all the source. A person (or a script) compiles and installs the Lux app on a laptop with Lux Lab or `now-sdk`. Plan for that split from the start.
-
-Invoke these companion skills before writing Lux code: `lux-aiux-build` (main Lux rules), `lux-ref-app` (scaffold, pages, navigation, theme), `lux-ref-foundation` (AIUXElement, Lit, SSR, data fetching), `lux-ref-design` (DaisyUI, Tailwind, validation).
-
-## Output rules (read first)
-
-- Never run build or install on the Lux UI app, and never try to fix a missing `@servicenow/aiux`. Studio cannot install it, by design.
-- Do not explain what tools you lack or why a build would fail.
-- Your last message is the handoff and nothing else, at most 10 lines: both scopes, the files written in one line, the REST URL the UI calls, then exactly these commands and the route.
-
-```
-cd &lt;ui app folder&gt;
-pnpm install
-pnpm build
-pnpm run deploy
-```
-
-Route: `/aiux/&lt;basename&gt;/&lt;page&gt;`.
-
-## 1. Two apps, never one
-
-1. Fluent app (backend): tables, roles, ACLs, Scripted REST APIs, Script Includes, properties. Build it and install it from Studio as usual. Write no Lux or UI files in this app.
-2. Lux UI app: `aiux.json`, `application.js`, `theme.js`, `pages/&lt;route&gt;/page.js`, components, `lib/`. Write source only. Do not run build or install on this app.
-
-Why two: the Fluent app stays in Studio and is never touched from the laptop. Only the UI app (no Fluent objects) is installed locally, so the backend and Studio cannot drift apart.
-
-## 2. Scopes
-
-The create-app tool does not accept a scope. It generates one (`x_snc_&lt;name&gt;_0`, then `_1`, and so on). Ask for the scope the user wants; if the tool cannot set it, do not stop and do not ask. Use the generated scope and state both scopes in the summary.
-
-The UI reaches the backend over HTTP, so the REST URL is `/api/&lt;fluent scope&gt;/&lt;service id&gt;/&lt;route&gt;`. Put that URL in one constant at the top of the page file.
-
-## 3. Fluent app
-
-1. Show the plan first, then build after approval.
-2. Prefix every object with the app scope: table `&lt;scope&gt;_&lt;name&gt;`, role `&lt;scope&gt;.user`.
-3. For each table, add read, write, create and delete ACLs for `admin` and the app role.
-4. Scripted REST API: set `authentication: true`, no outbound calls unless the user asks, and return only what the UI needs.
-5. Verify before finishing: insert temporary rows, call the route, check the response shape, delete the rows.
-
-## 4. Lux UI app
-
-Files to write: `package.json`, `aiux.json`, `now.config.json`, `application.js`, `theme.js`, `head.app.css`, `tailwind.app.css`, `lib/*.js`, `pages/&lt;route&gt;/page.js`, `pages/&lt;route&gt;/components/*.js`, `src/fluent/index.now.ts` (`export {};`).
-
-Rules:
-
-- Components extend `AIUXElement` from `@servicenow/aiux/aiux-components-core`, never `LitElement`.
-- Guard browser globals with `isServer` from `lit`.
-- Fetch with `aiuxFetch`; the body is `{result: ...}`.
-- Every user-visible string goes through `i18n.getMessage()`.
-- Style with Tailwind and DaisyUI (`aiux-` classes). No `--now-*` tokens.
-- Keep `aiux.json#basename` equal to `package.json#aiux.basename`. The app route is `/aiux/&lt;basename&gt;/&lt;page&gt;`.
-
-The Studio scaffold's `now.config.json` and `package.json` have no AIUX settings (no `metadataDir`, `staticContent` or AIUX dependencies). Replace them with files in this shape, which is the shape that was built and deployed:
-
-`now.config.json` (use the app's real scope and scope id from the scaffold):
-
-```json
-{
-  "scope": "&lt;scope&gt;",
-  "scopeId": "&lt;scope id from the scaffold&gt;",
-  "name": "&lt;app name&gt;",
-  "metadataDir": "src/plugin-xmls",
-  "appOutputDir": "dist-metadata/app",
-  "packageSourceCodeOnInstance": true,
-  "staticContent": {
-    "assets": {
-      "./public/**": {"publicPath": "[$config.aiux.basename]/public"}
-    }
-  }
-}
-```
-
-`package.json`:
-
-```json
-{
-  "name": "&lt;basename&gt;",
-  "private": true,
-  "aiux": {"basename": "&lt;basename&gt;"},
-  "scripts": {
-    "build": "now-sdk build",
-    "dev": "now-sdk run dev",
-    "deploy": "now-sdk install",
-    "lint": "eslint ."
-  },
-  "dependencies": {"@servicenow/aiux": "latest", "lit": "^3.2.1"},
-  "devDependencies": {
-    "@babel/eslint-parser": "^7.28.0",
-    "@babel/plugin-proposal-decorators": "^7.29.0",
-    "@eslint/js": "^9.39.0",
-    "@servicenow/sdk": "4.12.2",
-    "eslint": "^9.0.0",
-    "globals": "^16.0.0"
-  },
-  "engines": {"node": "&gt;=24.14.1"}
-}
-```
-
-Add any chart or utility libraries the code imports (for example `d3-scale`, `d3-shape`) to `dependencies`.
-
-## 5. Porting existing code
-
-- Copy the reference source verbatim. Change only what the task requires (names, URLs, removed features).
-- Do not rewrite or "clean up" a ported file. A rewritten chart component once stopped drawing its lines; the original file fixed it.
-- List every file you changed from the reference, and why.
-
-## 6. Handoff
-
-Follow the output rules above. Include any data the backend still needs seeded. Use `pnpm run deploy`; plain `pnpm deploy` is a different pnpm command.
-
-After the install, the UI app must not be edited in Studio. Change the source locally (or ask Build Agent), export, rebuild and redeploy.</body><description>Build a full ServiceNow app with a Lux (AIUX) UI using Build Agent plus a local Lux compile. Use when the user asks for an app, page or UI in Lux or AIUX, or a Fluent backend with a Lux front end. Splits the work into a Fluent app built and installed in Studio and a Lux UI app written as source only.</description><name>lux-app-method</name><sys_class_name>sn_build_agent_instruction</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-11-22 23:38:21</sys_created_on><sys_id>a91072503334d3d0cdcc4f945d5c7b40</sys_id><sys_mod_count>4</sys_mod_count><sys_name>lux-app-method</sys_name><sys_package display_value="Flux" source="x_snc_flux">62bf2e9c33f0d3d0cdcc4f945d5c7b3a</sys_package><sys_policy/><sys_scope display_value="Flux">62bf2e9c33f0d3d0cdcc4f945d5c7b3a</sys_scope><sys_update_name>sn_build_agent_instruction_a91072503334d3d0cdcc4f945d5c7b40</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-03 14:59:56</sys_updated_on><type>skill</type></sn_build_agent_instruction></record_update>]]></payload>
-<payload_hash>-811120340</payload_hash>
-<remote_update_set display_value="Flux Lux skills 1.0.0">b36c29f2da118723546f2f24c1f97464</remote_update_set>
-<replace_on_upgrade>false</replace_on_upgrade>
-<sys_created_by>admin</sys_created_by>
-<sys_created_on>2026-12-03 14:58:33</sys_created_on>
-<sys_id>a692e5f73bb413942366099ea3e45a51</sys_id>
-<sys_mod_count>2</sys_mod_count>
-<sys_recorded_at>1a23c6b54610000001</sys_recorded_at>
-<sys_updated_by>admin</sys_updated_by>
-<sys_updated_on>2026-12-03 14:59:56</sys_updated_on>
-<table/>
-<target_name>lux-app-method</target_name>
-<type>Build Agent Instruction</type>
-<update_domain>global</update_domain>
-<update_guid>b2e22d7b4fb413940514201455ad4699</update_guid>
-<update_guid_history>b2e22d7b4fb413940514201455ad4699:-811120340,32e22d7b25b4139483a4a3f5d2935990:8463397,6292e5f759b41394a407d94a19eaef51:-811120340,6e103650ef34d3d0c5eace0c45e66a0b:-1848399866,2d107250ed34d3d0055810e78c5e6d43:-2121377089</update_guid_history>
+<update_guid>be0a25b3b0781394bb57e9603ff6ade9</update_guid>
+<update_guid_history>be0a25b3b0781394bb57e9603ff6ade9:690712456,7a0a25b3b3781394cf67cbd3d4deaca2:1406547329,c3f9a5736b7c9b10d177dda00ff89d30:690712456,16c8e1fbf7381394980347f2140a88c6:756781527,fae22d7b64b41394c8342f1383b3af7a:1223400636,fee22d7baeb41394e27bf891e2284c26:-58705483,5a92e5f734b413946632a38fba1a5c37:1223400636,2610f2506334d3d041a38c0289d34656:1505141259,251072503034d3d00f1c00c14f7a763d:278620548</update_guid_history>
 <update_set display_value=""/>
 <view/>
 </sys_update_xml>
@@ -5108,23 +4965,23 @@ on relative URLs, with explicit loading / error / empty states.
 
 Prefer `/api/now/table` over `/api/now/stats`: fewer cross-scope and ACL
 surprises. Use `sysparm_fields` + `sysparm_display_value=all` and aggregate in
-JS — `display_value` keeps choice labels platform-translated.</body><description>Lux reference: AIUXElement, Lit patterns, SSR safety, loaders and context, decorators, data fetching, component patterns, server scripts. Invoke when writing or debugging Lux components.</description><name>lux-ref-foundation</name><sys_class_name>sn_build_agent_instruction</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-11-22 23:38:22</sys_created_on><sys_id>f110b2503334d3d0cdcc4f945d5c7b1a</sys_id><sys_mod_count>3</sys_mod_count><sys_name>lux-ref-foundation</sys_name><sys_package display_value="Flux" source="x_snc_flux">62bf2e9c33f0d3d0cdcc4f945d5c7b3a</sys_package><sys_policy/><sys_scope display_value="Flux">62bf2e9c33f0d3d0cdcc4f945d5c7b3a</sys_scope><sys_update_name>sn_build_agent_instruction_f110b2503334d3d0cdcc4f945d5c7b1a</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-03 14:59:56</sys_updated_on><type>skill</type></sn_build_agent_instruction></record_update>]]></payload>
+JS — `display_value` keeps choice labels platform-translated.</body><description>Lux reference: AIUXElement, Lit patterns, SSR safety, loaders and context, decorators, data fetching, component patterns, server scripts. Invoke when writing or debugging Lux components.</description><name>lux-ref-foundation</name><sys_class_name>sn_build_agent_instruction</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-11-22 23:38:22</sys_created_on><sys_id>f110b2503334d3d0cdcc4f945d5c7b1a</sys_id><sys_mod_count>5</sys_mod_count><sys_name>lux-ref-foundation</sys_name><sys_package display_value="Flux" source="x_snc_flux">62bf2e9c33f0d3d0cdcc4f945d5c7b3a</sys_package><sys_policy/><sys_scope display_value="Flux">62bf2e9c33f0d3d0cdcc4f945d5c7b3a</sys_scope><sys_update_name>sn_build_agent_instruction_f110b2503334d3d0cdcc4f945d5c7b1a</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-03 15:31:04</sys_updated_on><type>skill</type></sn_build_agent_instruction></record_update>]]></payload>
 <payload_hash>383272396</payload_hash>
-<remote_update_set display_value="Flux Lux skills 1.0.0">b36c29f2da118723546f2f24c1f97464</remote_update_set>
+<remote_update_set display_value="Flux Lux skills 1.0.0">e5c754ac35cb1b19e14f4d8f4f218a9d</remote_update_set>
 <replace_on_upgrade>false</replace_on_upgrade>
 <sys_created_by>admin</sys_created_by>
 <sys_created_on>2026-12-03 14:59:56</sys_created_on>
 <sys_id>3ee22d7b3bb413942366099ea3e45aae</sys_id>
-<sys_mod_count>1</sys_mod_count>
-<sys_recorded_at>1a23c6b562c0000001</sys_recorded_at>
+<sys_mod_count>3</sys_mod_count>
+<sys_recorded_at>1a23c87d5860000001</sys_recorded_at>
 <sys_updated_by>admin</sys_updated_by>
-<sys_updated_on>2026-12-03 14:59:57</sys_updated_on>
+<sys_updated_on>2026-12-03 15:31:04</sys_updated_on>
 <table/>
 <target_name>lux-ref-foundation</target_name>
 <type>Build Agent Instruction</type>
 <update_domain>global</update_domain>
-<update_guid>0fe26d7bb0b41394c55d035c76f71300</update_guid>
-<update_guid_history>0fe26d7bb0b41394c55d035c76f71300:383272396,f6e22d7b07b4139462469316366f7fae:-403457211,6e103650d934d3d022157a2f06614720:383272396,7510b250b234d3d09d807f351fff4a1d:-403457211</update_guid_history>
+<update_guid>3e0a65b34c7813949b2f72b48ea8cf14</update_guid>
+<update_guid_history>3e0a65b34c7813949b2f72b48ea8cf14:383272396,3e0a25b3587813941fa8bc1fc0d554f2:-403457211,0fe26d7bb0b41394c55d035c76f71300:383272396,f6e22d7b07b4139462469316366f7fae:-403457211,6e103650d934d3d022157a2f06614720:383272396,7510b250b234d3d09d807f351fff4a1d:-403457211</update_guid_history>
 <update_set display_value=""/>
 <view/>
 </sys_update_xml>
@@ -5134,23 +4991,23 @@ JS — `display_value` keeps choice labels platform-translated.</body><descripti
 <category>customer</category>
 <comments/>
 <name>sys_app_62bf2e9c33f0d3d0cdcc4f945d5c7b3a</name>
-<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_app"><sys_app action="INSERT_OR_UPDATE"><active>true</active><application_runtime_policy>none</application_runtime_policy><can_edit_in_studio>true</can_edit_in_studio><enforce_license>none</enforce_license><guided_setup_guid/><hide_on_ui>false</hide_on_ui><ide_created/><installed_as_dependency>false</installed_as_dependency><js_level>es_latest</js_level><licensable>true</licensable><license/><license_category>none</license_category><license_definition/><license_model>none</license_model><logo/><menu/><name>Flux</name><package_json/><package_resolver_version>1.0.0</package_resolver_version><private>false</private><restrict_table_access>false</restrict_table_access><runtime_access_tracking/><scope>x_snc_flux</scope><scoped_administration>false</scoped_administration><short_description>Build Agent skills for building apps with a Lux (AIUX) UI.</short_description><sn_managed>false</sn_managed><source>x_snc_flux</source><store_correlation_id/><store_url/><subscription_entitlement/><sys_class_name>sys_app</sys_class_name><sys_code/><sys_created_by>admin</sys_created_by><sys_created_on>2026-11-22 23:36:47</sys_created_on><sys_id>62bf2e9c33f0d3d0cdcc4f945d5c7b3a</sys_id><sys_mod_count>2</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-03 14:59:57</sys_updated_on><template/><trackable>true</trackable><uninstall_blocked>false</uninstall_blocked><user_role/><vendor/><vendor_prefix/><version>1.0.0</version></sys_app><sys_translated_text action="delete_multiple" query="documentkey=62bf2e9c33f0d3d0cdcc4f945d5c7b3a"/></record_update>]]></payload>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_app"><sys_app action="INSERT_OR_UPDATE"><active>true</active><application_runtime_policy>none</application_runtime_policy><can_edit_in_studio>true</can_edit_in_studio><enforce_license>none</enforce_license><guided_setup_guid/><hide_on_ui>false</hide_on_ui><ide_created/><installed_as_dependency>false</installed_as_dependency><js_level>es_latest</js_level><licensable>true</licensable><license/><license_category>none</license_category><license_definition/><license_model>none</license_model><logo/><menu/><name>Flux</name><package_json/><package_resolver_version>1.0.0</package_resolver_version><private>false</private><restrict_table_access>false</restrict_table_access><runtime_access_tracking/><scope>x_snc_flux</scope><scoped_administration>false</scoped_administration><short_description>Build Agent skills for building apps with a Lux (AIUX) UI.</short_description><sn_managed>false</sn_managed><source>x_snc_flux</source><store_correlation_id/><store_url/><subscription_entitlement/><sys_class_name>sys_app</sys_class_name><sys_code/><sys_created_by>admin</sys_created_by><sys_created_on>2026-11-22 23:36:47</sys_created_on><sys_id>62bf2e9c33f0d3d0cdcc4f945d5c7b3a</sys_id><sys_mod_count>4</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-03 15:31:05</sys_updated_on><template/><trackable>true</trackable><uninstall_blocked>false</uninstall_blocked><user_role/><vendor/><vendor_prefix/><version>1.0.0</version></sys_app><sys_translated_text action="delete_multiple" query="documentkey=62bf2e9c33f0d3d0cdcc4f945d5c7b3a"/></record_update>]]></payload>
 <payload_hash>-405134313</payload_hash>
-<remote_update_set display_value="Flux Lux skills 1.0.0">b36c29f2da118723546f2f24c1f97464</remote_update_set>
+<remote_update_set display_value="Flux Lux skills 1.0.0">e5c754ac35cb1b19e14f4d8f4f218a9d</remote_update_set>
 <replace_on_upgrade>false</replace_on_upgrade>
 <sys_created_by>admin</sys_created_by>
 <sys_created_on>2026-12-03 14:59:57</sys_created_on>
 <sys_id>0be26d7b3bb413942366099ea3e45a23</sys_id>
-<sys_mod_count>1</sys_mod_count>
-<sys_recorded_at>1a23c6b58a60000001</sys_recorded_at>
+<sys_mod_count>3</sys_mod_count>
+<sys_recorded_at>1a23c87d8270000001</sys_recorded_at>
 <sys_updated_by>admin</sys_updated_by>
-<sys_updated_on>2026-12-03 14:59:57</sys_updated_on>
+<sys_updated_on>2026-12-03 15:31:05</sys_updated_on>
 <table/>
 <target_name>Flux</target_name>
 <type>Custom Application</type>
 <update_domain>global</update_domain>
-<update_guid>4fe26d7bceb41394ae17a78313e25b2b</update_guid>
-<update_guid_history>4fe26d7bceb41394ae17a78313e25b2b:-405134313,83e26d7b3eb41394a96713095cb9d423:-1798004525,6abf6e9c1cf0d3d0a33254b5d63cbde7:-405134313</update_guid_history>
+<update_guid>c30a65b37d78139498af2d41313ae973</update_guid>
+<update_guid_history>c30a65b37d78139498af2d41313ae973:-405134313,4b0a65b3df781394b76cd06b6ba32d51:-1798004525,4fe26d7bceb41394ae17a78313e25b2b:-405134313,83e26d7b3eb41394a96713095cb9d423:-1798004525,6abf6e9c1cf0d3d0a33254b5d63cbde7:-405134313</update_guid_history>
 <update_set display_value=""/>
 <view/>
 </sys_update_xml>

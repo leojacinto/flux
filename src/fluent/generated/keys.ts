@@ -20,6 +20,7 @@ declare global {
                     'skill-lux-app-method': {
                         table: 'sn_build_agent_instruction'
                         id: '81bdbf04222a4b1b920816e1e3cd119a'
+                        deleted: true
                     }
                     'skill-lux-ref-app': {
                         table: 'sn_build_agent_instruction'

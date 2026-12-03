@@ -8,7 +8,7 @@ import fs from 'node:fs';
 import {authed, BASE} from './lib.mjs';
 
 const NAME = 'Flux Lux skills 1.0.0';
-const DESC = 'The Flux app and five Build Agent skills for building apps with a Lux (AIUX) UI: lux-app-method, lux-aiux-build, lux-ref-app, lux-ref-foundation, lux-ref-design.';
+const DESC = 'The Flux app and four Build Agent skills for building apps with a Lux (AIUX) UI: lux-aiux-build, lux-ref-app, lux-ref-foundation, lux-ref-design.';
 const {browser, get, patch, raw, page, tok} = await authed();
 const app = (await get('sys_app?sysparm_query=scope=x_snc_flux&sysparm_fields=sys_id'))[0];
 if (!app) throw new Error('No app with scope x_snc_flux');

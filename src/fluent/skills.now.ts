@@ -17,19 +17,6 @@ Record({
 })
 
 Record({
-    $id: Now.ID['skill-lux-app-method'],
-    table: 'sn_build_agent_instruction',
-    data: {
-        name: "lux-app-method",
-        description: "Build a full ServiceNow app with a Lux (AIUX) UI using Build Agent plus a local Lux compile. Use when the user asks for an app, page or UI in Lux or AIUX, or a Fluent backend with a Lux front end. Splits the work into a Fluent app built and installed in Studio and a Lux UI app written as source only.",
-        type: 'skill',
-        applies_to: 'instance',
-        active: true,
-        body: Now.include('./skill-bodies/lux-app-method.md'),
-    },
-})
-
-Record({
     $id: Now.ID['skill-lux-ref-app'],
     table: 'sn_build_agent_instruction',
     data: {
