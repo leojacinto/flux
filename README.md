@@ -47,9 +47,10 @@ Keeping repo and instance in sync: edit skills in the instance if you like, then
 cd scripts && npm install && cd ..
 export INSTANCE_URL=https://<instance>.service-now.com
 export INSTANCE_USER=<admin user> INSTANCE_PASSWORD=<password>
-node scripts/login.mjs
 node scripts/load-skills.mjs run
 ```
+
+With `INSTANCE_USER` and `INSTANCE_PASSWORD` set, the scripts call the instance with Basic auth, which also works when the login has multi-factor authentication. `node scripts/login.mjs` (browser session) is only needed by the recording scripts.
 
 The skill records belong to an app with scope `x_snc_flux` (set `SKILLS_APP_SCOPE` to use another). Create that app once, in Studio or under System Applications. The loader switches your application picker to it and restores the picker afterwards.
 
