@@ -6,6 +6,21 @@ Studio cannot install `@servicenow/aiux`, so it cannot compile or install a Lux 
 
 Invoke these companion skills before writing Lux code: `lux-aiux-build` (main Lux rules), `lux-ref-app` (scaffold, pages, navigation, theme), `lux-ref-foundation` (AIUXElement, Lit, SSR, data fetching), `lux-ref-design` (DaisyUI, Tailwind, validation).
 
+## Output rules (read first)
+
+- Never run build or install on the Lux UI app, and never try to fix a missing `@servicenow/aiux`. Studio cannot install it, by design.
+- Do not explain what tools you lack or why a build would fail.
+- Your last message is the handoff and nothing else, at most 10 lines: both scopes, the files written in one line, the REST URL the UI calls, then exactly these commands and the route.
+
+```
+cd <ui app folder>
+pnpm install
+pnpm build
+pnpm run deploy
+```
+
+Route: `/aiux/<basename>/<page>`.
+
 ## 1. Two apps, never one
 
 1. Fluent app (backend): tables, roles, ACLs, Scripted REST APIs, Script Includes, properties. Build it and install it from Studio as usual. Write no Lux or UI files in this app.
@@ -94,16 +109,8 @@ Add any chart or utility libraries the code imports (for example `d3-scale`, `d3
 - Do not rewrite or "clean up" a ported file. A rewritten chart component once stopped drawing its lines; the original file fixed it.
 - List every file you changed from the reference, and why.
 
-## 6. Finish with a handoff summary
+## 6. Handoff
 
-End the UI app run with a summary that lists: both scopes, every file written, the REST URL the UI calls, any data the backend still needs seeded, and the commands to run from inside the UI app folder on a laptop:
-
-```
-pnpm install
-pnpm build
-pnpm run deploy
-```
-
-Use `pnpm run deploy`; plain `pnpm deploy` is a different pnpm command. The app then loads at `/aiux/<basename>/<page>`.
+Follow the output rules above. Include any data the backend still needs seeded. Use `pnpm run deploy`; plain `pnpm deploy` is a different pnpm command.
 
 After the install, the UI app must not be edited in Studio. Change the source locally (or ask Build Agent), export, rebuild and redeploy.

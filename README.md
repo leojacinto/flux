@@ -56,7 +56,7 @@ The skill records belong to an app with scope `x_snc_flux` (set `SKILLS_APP_SCOP
 Other ways to get the same five skills, pick one (the instance refuses two skills with the same name):
 
 * **As a Fluent app.** The repo root is a Fluent app (`now.config.json`, scope `x_snc_flux`) whose records are the skills. In Studio or the IDE, clone `https://github.com/leojacinto/flux` as an app, then build and install. Or from a terminal: `pnpm install && pnpm build && pnpm run deploy`. After editing a skill, run `npm run sync` to regenerate `src/fluent/` from `skills/`.
-* **As an update set.** `update-sets/flux-lux-skills-1.0.0.xml` holds the Flux app and the five skills. In System Update Sets > Retrieved Update Sets, use Import Update Set from XML, then Preview and Commit.
+* **As an update set.** `update-sets/flux-lux-skills-1.0.0.xml` holds the Flux app and the five skills. In System Update Sets > Retrieved Update Sets, use Import Update Set from XML, then Preview and Commit. The file can lag behind `skills/`; `scripts/build-update-set.mjs` rebuilds it from an instance that has the current skills.
 
 Then, in Studio's Build Agent:
 

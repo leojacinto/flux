@@ -2,6 +2,8 @@
 Lux is the product name for the AIUX framework (@servicenow/aiux, Lit, AIUXElement). Output for Lux requests must be a Lux app: aiux.json, application.js, theme.js, pages/<route>/page.js, plus Fluent (*.now.ts) for tables, ACLs and REST APIs. Never produce React UI Pages for Lux requests.
 Before writing code, invoke lux-app-method (how to split a full app between Studio and a local Lux build), then these companion skills by name: lux-ref-app (project scaffold to copy, pages, navigation, theme), lux-ref-foundation (AIUXElement, Lit, SSR, loaders, data fetching, server scripts), lux-ref-design (DaisyUI, Tailwind, validation, audit). Paths such as references/... in the text below refer to files inside those companion skills.
 
+In Studio and Build Agent, a Lux UI app is never built or installed: write the source and finish with the short handoff described in `lux-app-method`. Do not narrate tool limits.
+
 # AIUX Build
 
 Orchestrator skill for building production-quality AIUX apps. It directs the LLM to the right reference file or companion skill at each decision point.
