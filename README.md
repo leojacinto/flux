@@ -84,6 +84,8 @@ What needed a person:
 
 Files: `examples/meccha-octopus/lux-app` (build this one), `examples/meccha-octopus/fluent-app` (reference only, already installed from Studio), and `examples/meccha-octopus/scripts` (`seed-shots.mjs`, `check-pool.mjs`) for the shot table. The prompts were the templates in `prompts/` filled in, plus the original source supplied to Build Agent for porting.
 
+The two example apps have `now.config.example.json` instead of `now.config.json` on purpose. Studio and the IDE treat every `now.config.json` in a workspace as an application, so with the real name they show up in the app picker and the IDE tries to build them. To build the test case, copy `lux-app` out of this repo, rename the file to `now.config.json`, and put in your own scope and scope id.
+
 ## Layout
 
 * `skills/` — the skills and `NOTICE.md`.
